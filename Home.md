@@ -1,4 +1,3 @@
-# StrikeTeamUtils Official Wiki 📖
 **StrikeTeamUtils** is a plugin made to help you handle scoreboard teams easier. <br>
 It allows you to teleport a whole team, enable glow, mass adding players to teams and much much more. <br><br>
 ![StrikeTeamUtils Logo](https://i.imgur.com/zY7PV4M.png)
